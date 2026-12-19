@@ -1,0 +1,12 @@
+{
+  "aircrafts": [
+    {
+      "id": "fbw_a32nx",
+      "name": "FBW A32NX",
+      "mcdu": {
+        "port": 8380,
+        "path": "/interfaces/mcdu"
+      }
+    }
+  ]
+}
