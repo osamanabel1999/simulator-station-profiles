@@ -7,6 +7,14 @@
         "port": 8380,
         "path": "/interfaces/mcdu"
       }
+    },
+    {
+      "id": "a320_family",
+      "name": "A320 Family",
+      "mcdu": {
+        "port": 8380,
+        "path": "/interfaces/mcdu"
+      }
     }
   ]
 }
